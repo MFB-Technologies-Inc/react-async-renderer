@@ -1,0 +1,9 @@
+{
+  "changes": [
+    {
+      "packageName": "@mfbtech/react-async-renderer",
+      "comment": "Override dev-only cross-spawn (>=7.1.1) and minimatch 9.x (>=11.0.8) to clear Dependabot advisories.",
+      "type": "NONE"
+    }
+  ]
+}
