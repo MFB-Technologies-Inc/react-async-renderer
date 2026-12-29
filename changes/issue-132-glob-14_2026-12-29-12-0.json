@@ -1,0 +1,9 @@
+{
+  "changes": [
+    {
+      "packageName": "@mfbtech/react-async-renderer",
+      "comment": "Upgrade dev-only jest to 30 and rimraf to 6, and override glob (>=14.0.6), flat-cache rimraf and test-exclude minimatch (>=11.0.8) to clear the glob ignore-bypass advisory.",
+      "type": "NONE"
+    }
+  ]
+}
