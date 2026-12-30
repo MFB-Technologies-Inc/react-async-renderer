@@ -2,7 +2,7 @@
   "changes": [
     {
       "packageName": "@mfbtech/react-async-renderer",
-      "comment": "Upgrade dev-only jest to 30 and rimraf to 6, and override glob (>=14.0.6), flat-cache rimraf and test-exclude minimatch (>=11.0.8) to clear the glob ignore-bypass advisory.",
+      "comment": "Upgrade dev-only jest to 30 and rimraf to 6, replacing glob 7 and 10 with glob 14 (override ^14.0.6) to clear GHSA-5j98-mcp5-4vw2 and GHSA-3g3m-2fjr-6pw4, and raise the minimatch overrides to ^11.0.25 to clear GHSA-p9q2-3w37-w9wr.",
       "type": "NONE"
     }
   ]
